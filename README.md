@@ -72,7 +72,6 @@ CarParts_cleaned_and_synthetic.ipynb  # cleans the raw Kaggle CSV, layers synthe
 prices_dataset_cleaned_augmented.csv
 monthly_sales_history.csv
 Portfolio_CarPartsPricing.xlsx
-assumptions_and_methodology.md
 ```
 
 The generator uses a fixed seed (42). One honest nuance: random draws are
